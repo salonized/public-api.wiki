@@ -11,7 +11,7 @@ Every company has their own unique subdomain. Any API call listed here is called
 
 Simple feed that lists all bookable services including their price and duration.
 
-**URL:** `https://salonized.salonized.com/services.json` 
+**URL:** `https://salonized.salonized.com/services.json`  
 **RESPONSE:**
 
 ```json

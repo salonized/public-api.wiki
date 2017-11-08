@@ -81,19 +81,20 @@ When you have one or more service ids and a date you can query all available tim
 
 ### Create booking
 
-METHOD: **POST**   
-ENDPOINT: https://salonized.salonized.com/bookings   
-POST DATA:
+**METHOD:** POST   
+**ENDPOINT:** `https://salonized.salonized.com/bookings`   
+**POST DATA:**
 ```
-booking[resource_id]: 356 *
-booking[service_ids][]: 4750
-booking[appointment_at]: 2017-06-24 09:00
+booking[resource_id]: 356
+booking[service_ids][]: 24956
+booking[service_ids][]4750
+booking[appointment_at]: 2017-12-24 09:00
 booking[first_name]: Danny
 booking[last_name]: Hiemstra
-booking[address]: Herengracht 504
+booking[address]: Herengracht 575
 booking[postalcode]: 1017CB
 booking[city]: Amsterdam
-booking[phone]: 0622073416
-booking[email]: dannyhiemstra@gmail.com
+booking[phone]: 0612345678
+booking[email]: danny@salonized.com
 booking[notes]: Notes
 ```

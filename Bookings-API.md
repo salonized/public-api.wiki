@@ -81,12 +81,10 @@ When you have one or more service ids and a date you can query all available tim
 
 ### Create booking
 
-Uiteindelijk kun je de booking maken door een POST request te sturen naar
-https://sjaak-ridder.salonized.com/bookings
-
-De volgende data wordt verwacht:
-
-layout: standalone
+METHOD: **POST**
+ENDPOINT: https://salonized.salonized.com/bookings
+POST DATA:
+```
 booking[resource_id]: 356 *
 booking[service_ids][]: 4750
 booking[appointment_at]: 2017-06-24 09:00
@@ -98,7 +96,4 @@ booking[city]: Amsterdam
 booking[phone]: 0622073416
 booking[email]: dannyhiemstra@gmail.com
 booking[notes]: Notes
-
-* resource_id kun je uit de timeslots endpoint halen
-
-Ik vermoed dat je wel wat problemen krijgt met CORS. Laat even weten als je hier tegen aan loopt.
+```

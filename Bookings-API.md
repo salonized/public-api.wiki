@@ -36,7 +36,7 @@ Simple feed that lists all bookable services including their price and duration.
 With a specified service and a given start date you can get a list with all dates that have at least one opening.
 This endpoint will return results for a maximum of 6 weeks from the given start date.
 
-**ENDPOINT:** https://salonized.salonized.com/bookings/available_days?service_ids=24956,4750&date=2017-12-01
+**ENDPOINT:** `https://salonized.salonized.com/bookings/available_days?service_ids=24956,4750&date=2017-12-01`   
 **RESPONSE:**
 ```json
 {

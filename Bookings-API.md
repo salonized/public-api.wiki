@@ -16,16 +16,16 @@ Simple feed that lists all bookable services including their price and duration.
 
 ```json
 {
-	"services": [{
-		"id": 4751,
-		"name": "Facial",
-		"sort_order": 0,
-		"duration": 30,
-		"buffer": 90,
-		"price": 5000,
-		"category_id": 36654,
-		"category_name": "Algemeen"
-	}]
+  "services": [{
+    "id": 4751,
+    "name": "Facial",
+    "sort_order": 0,
+    "duration": 30,
+    "buffer": 90,
+    "price": 5000,
+    "category_id": 36654,
+    "category_name": "Algemeen"
+  }]
 }
 ```
 

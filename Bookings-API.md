@@ -81,8 +81,8 @@ When you have one or more service ids and a date you can query all available tim
 
 ### Create booking
 
-METHOD: **POST**
-ENDPOINT: https://salonized.salonized.com/bookings
+METHOD: **POST**   
+ENDPOINT: https://salonized.salonized.com/bookings   
 POST DATA:
 ```
 booking[resource_id]: 356 *

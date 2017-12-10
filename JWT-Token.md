@@ -16,4 +16,6 @@ $token = array(
     "custom_param_1" => "foo",
     "custom_param_2" => "bar"
 );
+
+$url = "https://salonized.salonized.com/bookings/new?token=" . $token;
 ```

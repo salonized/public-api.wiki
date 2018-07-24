@@ -11,7 +11,7 @@ Every company has their own unique subdomain. Any API call listed here is called
 
 Feed that lists all locations with their name and address details.
 
-**URL:** `https://salonized.salonized.com/bookings/locations.json`
+**URL:** `https://salonized.salonized.com/bookings/locations.json`  
 **RESPONSE:**
 
 ```
@@ -33,7 +33,7 @@ Feed that lists all locations with their name and address details.
 
 Feed that lists all resources (employees) and the location they belong to.
 
-**URL:** `https://salonized.salonized.com/bookings/resources.json`
+**URL:** `https://salonized.salonized.com/bookings/resources.json`  
 **RESPONSE:**
 
 ```
@@ -54,7 +54,7 @@ Feed that lists all resources (employees) and the location they belong to.
 
 It's also possible to retrieve only the resources for a specific location_id and/or a service:
 
-**URL:** `https://salonized.salonized.com/bookings/resources.json?location_id=123&services=1234`
+**URL:** `https://salonized.salonized.com/bookings/resources.json?location_id=123&services=1234`  
 **RESPONSE:**
 
 ```
@@ -73,7 +73,7 @@ It's also possible to retrieve only the resources for a specific location_id and
 
 Feed that lists all bookable services including their price and duration.
 
-**URL:** `https://salonized.salonized.com/bookings/services.json`
+**URL:** `https://salonized.salonized.com/bookings/services.json`  
 **RESPONSE:**
 
 ```
@@ -96,7 +96,7 @@ Feed that lists all bookable services including their price and duration.
 With a specified service and a given start date you can get a list with all dates that have at least one opening.
 This endpoint will return results for a maximum of 6 weeks from the given start date.
 
-**ENDPOINT:** `https://salonized.salonized.com/bookings/available_days?service_ids=24956,4750&date=2017-12-01`   
+**ENDPOINT:** `https://salonized.salonized.com/bookings/available_days?service_ids=24956,4750&date=2017-12-01`  
 **RESPONSE:**
 ```json
 {

@@ -7,27 +7,87 @@ It might be possible that a 3rd party encounters issue for example with CORS. Pl
 
 Every company has their own unique subdomain. Any API call listed here is called within the micro site of the customer. For example you can check out our demo micro site on https://salonized.salonized.com
 
-## Services list
+## Locations list
 
-Simple feed that lists all bookable services including their price and duration.
+Feed that lists all locations with their name and address details.
 
-**URL:** `https://salonized.salonized.com/services.json`  
+**URL:** `https://salonized.salonized.com/booking/locations.json`
 **RESPONSE:**
 
-```json
+```
 {
-  "services": [
-    {
-      "id": 4751,
-      "name": "Facial",
-      "sort_order": 0,
-      "duration": 30,
-      "buffer": 90,
-      "price": 5000,
-      "category_id": 36654,
-      "category_name": "Algemeen"
-    }
-  ]
+  "locations": [{
+    "id": 1234,
+    "internal_name": "Amsterdam",
+    "name": "Salonized Amsterdam HQ",
+    "address": "Herengracht 575",
+    "postalcode": "1017 CD",
+    "city": "Amsterdam",
+    "phone": "020-8932386",
+    "sort_order": 0
+  }]
+}
+```
+
+## Resources list
+
+Feed that lists all resources (employees) and the location they belong to.
+
+**URL:** `https://salonized.salonized.com/booking/resources.json`
+**RESPONSE:**
+
+```
+{
+  "resources/employees": [{
+    "id": 1234,
+    "location_id": 123,
+    "name": "James Bond",
+    "type": "employee"
+  }, {
+    "id": 5678,
+    "location_id": 123,
+    "name": "Austin Powers",
+    "type": "employee"
+  }]
+}
+```
+
+It's also possible to retrieve only the resources for a specific location_id and/or a service:
+
+**URL:** `https://salonized.salonized.com/booking/resources.json?location_id=123&services=1234`
+**RESPONSE:**
+
+```
+{
+  "resources/employees": [{
+    "id": 1234,
+    "location_id": 123,
+    "name": "James Bond",
+    "type": "employee"
+  }]
+}
+```
+
+
+## Services list
+
+Feed that lists all bookable services including their price and duration.
+
+**URL:** `https://salonized.salonized.com/booking/services.json`
+**RESPONSE:**
+
+```
+{
+  "services": [{
+    "id": 1234,
+    "name": "Beard Trim",
+    "sort_order": 0,
+    "duration": 40,
+    "buffer": 0,
+    "price": 3000,
+    "category_id": 112409,
+    "category_name": "Mokum Barbers"
+  }]
 }
 ```
 

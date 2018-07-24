@@ -80,13 +80,42 @@ Feed that lists all bookable services including their price and duration.
 {
   "services": [{
     "id": 1234,
-    "name": "Beard Trim",
+    "name": "Botox behandeling",
     "sort_order": 0,
-    "duration": 40,
+    "duration": 30,
     "buffer": 0,
-    "price": 3000,
-    "category_id": 112409,
-    "category_name": "Mokum Barbers"
+    "price": 10000,
+    "category_id": 36654,
+    "category_name": "Algemeen"
+  }, {
+    "id": 5678,
+    "name": "Gelaatsbehandeling",
+    "sort_order": 0,
+    "duration": 75,
+    "buffer": 0,
+    "price": 5000,
+    "category_id": 36654,
+    "category_name": "Algemeen"
+  }]
+}
+```
+
+It's also possible to retrieve only the services for specific resource_id:
+
+**URL:** `https://salonized.salonized.com/bookings/services.json?resource_id=1234`  
+**RESPONSE:**
+
+```
+{
+  "services": [{
+    "id": 5678,
+    "name": "Gelaatsbehandeling",
+    "sort_order": 0,
+    "duration": 75,
+    "buffer": 0,
+    "price": 5000,
+    "category_id": 36654,
+    "category_name": "Algemeen"
   }]
 }
 ```

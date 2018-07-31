@@ -7,6 +7,41 @@ It might be possible that a 3rd party encounters issue for example with CORS. Pl
 
 Every company has their own unique subdomain. Any API call listed here is called within the micro site of the customer. For example you can check out our demo micro site on https://salonized.salonized.com
 
+## Booking config
+
+Config data to configure booking widget according to salon admin settings
+
+**URL:** `https://salonized.salonized.com/bookings/booking_config.json`  
+**RESPONSE:**
+
+```
+{
+  "company": {
+    "field_order": ["service", "location", "resource"],
+    "show_service_prices": true,
+    "allow_multiple_services": false,
+    "resource_selection": "manual",
+    "address_fields": "hidden"
+  }
+}
+```
+
+`field_order` defines the order of the service, location and resource selects.
+
+`show_service_prices` is a boolean which states whether services prices should be visible.
+
+`allow_multiple_services` is a boolean which states whether only one or multiple services should be selectable.
+
+`resource_selection` can be one of:
+- `automatic`: don't show resource select and choose one implicitly.
+- `manual`: show resource select, but make it optional.
+- `required`: show resource select and make it required.
+
+`address_field` can be one of:
+- `hidden`: don't show address fields.
+- `optional`: show address fields, but can be blank.
+- `required`: show address fields and should be filled in.
+
 ## Locations list
 
 Feed that lists all locations with their name and address details.

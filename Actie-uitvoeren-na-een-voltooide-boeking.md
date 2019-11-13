@@ -2,7 +2,7 @@ Wij sturen via de [JavaScript messages API](https://developer.mozilla.org/en-US/
 
 ```js
 window.addEventListener("message", function(e) {
-  if (e.data == 'complete.sz.booking') {
+  if (e.data === 'complete.sz.booking') {
     // perform action
   }
 });

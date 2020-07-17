@@ -7,3 +7,5 @@ window.addEventListener("message", function(e) {
   }
 });
 ```
+
+Please note that for the new booking widget the event name `sz-booking-open ` is used instead of `complete.sz.booking`. The widget does not trigger an event when you accept payments. This is a limitation because the whole parent frame is redirected to the payment provider and therefore we cannot trigger an event to the parent frame.
